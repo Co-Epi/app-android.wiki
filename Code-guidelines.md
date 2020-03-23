@@ -6,7 +6,7 @@
 - Use extensions.
   - If they are shared, put them in a file \<ClassName\>Extensions (e.g. TextFieldExtensions.kt)
   - If they are specific to a class/file, make them private.
-- Idiomatic Kotlin (`let`, `apply`, `also`, etc.). But keep readability in mind! Often a simple `if != null` is better.
+- Use idiomatic Kotlin (`let`, `apply`, `also`, etc.). But keep readability in mind! Often a simple `if != null` is better.
 - Prefer composition over inheritance.
 - Prefer immutability.
 - Prefer explicit type declarations for instance variables.
