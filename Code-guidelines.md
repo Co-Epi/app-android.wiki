@@ -15,4 +15,4 @@
 - Use Rx in services / repos / business logic / view models and live data only to interface with the UI.
 - Use [View binding](https://developer.android.com/topic/libraries/view-binding).
 - Don't use `ViewPager`. User `RecyclerView` with `SnapHelper` or `ViewPager2`
-- Use static imports where possible (e.g. enums, `string` or `drawable` resources). This improves readability. It makes writing / copy pasting a bit annoying but reading is more frequent. Just place cursor over code and press `ALT`+`ENTER`. AS will offer the import.
+- Use static imports where possible (e.g. enums, `string` or `drawable` resources). This improves readability. It makes writing / copy pasting a bit annoying but reading is more frequent. Place cursor over code and press `ALT`+`ENTER`. AS will offer the import.
