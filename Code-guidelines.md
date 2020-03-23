@@ -1,7 +1,7 @@
 - Use Kotlin.
 - Keep it simple! 
 - Keep functions and classes reasonably short.
-- Try to minimize side effects and prefer pure functions.
+- Minimize side effects.
 - Avoid force unwrap (`!!`) and `lateinit`. If needed, use `?: throw Exception("Meaningful message")`.
 - Use extensions.
   - If they are shared, put them in a file \<ClassName\>Extensions (e.g. TextFieldExtensions.kt)
