@@ -14,3 +14,4 @@
 - If something is difficult to understand, add some documentation.
 - Use Rx in services / repos / business logic / view models and live data only to interface with the UI.
 - Use [View binding](https://developer.android.com/topic/libraries/view-binding).
+- Don't use `ViewPager`. User `RecyclerView` with `SnapHelper` or `ViewPager2`
