@@ -1,0 +1,8 @@
+- Single activity app
+- RxJava
+- MVVM
+- Koin
+- Room
+- Live data in the outer seams (`ViewModel` -> `Fragment`) to add lifecycle handling.
+- One way data binding (`ViewModel` -> UI)
+- Navigation component
