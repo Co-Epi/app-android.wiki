@@ -7,10 +7,10 @@ Other than that, this app uses a conventional "state of the art" Android tech st
 - [RxJava 2](https://github.com/ReactiveX/RxJava)
 - [MVVM](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel)
 - [Koin](https://insert-koin.io/)
-- Live data in the outer seams (`ViewModel` -> `Fragment`) to add lifecycle handling.
+- [LiveData](https://developer.android.com/topic/libraries/architecture/livedata) in the outer seams (`ViewModel` -> `Fragment`) to add lifecycle handling.
 - One way data binding (`ViewModel` -> UI)
 - [Navigation component](https://developer.android.com/guide/navigation/navigation-getting-started)
-- Initially Room. It was replaced with Realm, due to performance requirements for the TCN matching, but these are outdated now. The database is now expected to be migrated to the [Rust library](https://github.com/Co-Epi/app-backend-rust), which uses Sqlite.
+- Initially [Room](https://developer.android.com/topic/libraries/architecture/room). It was replaced with [Realm](https://realm.io/docs/java/latest/), due to performance requirements for the TCN matching, but these are outdated now. The database is now expected to be migrated to the [Rust library](https://github.com/Co-Epi/app-backend-rust), which uses Sqlite.
 - Occasionally coroutines, e.g. it was easier to parallelize the matching with them than with RxJava. This was moved now to the Rust library, though.
 - There are currently no tests, because they were moved to the [Rust library](https://github.com/Co-Epi/app-backend-rust) / the [Android core app](https://github.com/Co-Epi/app-backend-rust/tree/master/android/core). This may change, though the idea is to prioritize testing the domain logic and services, which are in core.
 - The bluetooth part of the contact tracing protocol, resides in the [Android TCN library](https://github.com/TCNCoalition/tcn-client-android)
