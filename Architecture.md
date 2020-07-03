@@ -13,3 +13,4 @@ Other than that, this app uses a conventional "state of the art" Android tech st
 - Initially Room. It was replaced with Realm, due to performance requirements for the TCN matching, but these are outdated now. The database is now expected to be migrated to the [Rust library](https://github.com/Co-Epi/app-backend-rust), which uses Sqlite.
 - Occasionally coroutines, e.g. it was easier to parallelize the matching with them than with RxJava. This was moved now to the Rust library, though.
 - There are currently no tests, because they were moved to the [Rust library](https://github.com/Co-Epi/app-backend-rust) / the [Android core app](https://github.com/Co-Epi/app-backend-rust/tree/master/android/core). This may change, though the idea is to prioritize testing the domain logic and services, which are in core.
+- The bluetooth resides in the [Android TCN library](https://github.com/TCNCoalition/tcn-client-android)
